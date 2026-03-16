@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<!-- saved from url=(0038)http://www.habbcrazy.net/guides/badges -->
+<html lang="en" class="js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers applicationcache svg inlinesvg smil svgclippaths"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:image" content="http://www.habbcrazy.net/images/touch/og-image.png">
+<meta property="og:description" content="HabbCrazy is an official Habbo Fansite which is full of features such as Radio, Badge Guides, News, Competitions, Events, Forum, Habbo Imager, Font Generator, Behind the Habbo and much much more.">
+<meta name="description" content="HabbCrazy is an official Habbo Fansite which is full of features such as Radio, Badge Guides, News, Competitions, Events, Forum, Habbo Imager, Font Generator, Behind the Habbo and much much more.">
+<meta name="keywords" content="Habbo Fansite Competitions Radio Jobs Behind The Habbo Events Forum News Font Generator Habbo Imager Win Credits Quests Badges .:Jack120:. Moh Skullarmy 000-jase-000 Jag Koalafications scanner alteration Habbo Badges - HabbCrazy">
+<script async="" src="./sez_files/analytics.js"></script><script async="" src="./sez_files/cloudflare.min.js"></script><script type="text/javascript">
+//<![CDATA[
+try{if (!window.CloudFlare) {var CloudFlare=[{verbose:0,p:0,byc:0,owlid:"cf",bag2:1,mirage2:0,oracle:0,paths:{cloudflare:"/cdn-cgi/nexp/dok3v=1613a3a185/"},atok:"eac066cbe7f5fe47bca20900825a8aca",petok:"7e67b74dd3ad104e1febf7ccc7d559f9ca7a6f07-1477059628-1800",zone:"habbcrazy.net",rocket:"0",apps:{"abetterbrowser":{"ie":"6"}}}];!function(a,b){a=document.createElement("script"),b=document.getElementsByTagName("script")[0],a.async=!0,a.src="//ajax.cloudflare.com/cdn-cgi/nexp/dok3v=088620b277/cloudflare.min.js",b.parentNode.insertBefore(a,b)}()}}catch(e){};
+//]]>
+</script>
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="http://www.habbcrazy.net/images/touch/apple-touch-icon-144x144-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="http://www.habbcrazy.net/images/touch/apple-touch-icon-114x114-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="http://www.habbcrazy.net/images/touch/apple-touch-icon-72x72-precomposed.png">
+<link rel="apple-touch-icon-precomposed" href="http://www.habbcrazy.net/images/touch/apple-touch-icon-57x57-precomposed.png">
+<link rel="icon" type="image/png" href="http://www.habbcrazy.net/images/favicon.png">
+<title>Habbo Badges - HabbCrazy</title>
+<script src="./sez_files/jquery.min.js"></script>
+<script src="./sez_files/modernizr.js"></script>
+<script src="./sez_files/jquery-ui.min.js"></script>
+<link href="./sez_files/bootstrap.min.css" rel="stylesheet">
+<link href="./sez_files/uielement.css" rel="stylesheet">
+<link href="./sez_files/layout.css" rel="stylesheet">
+<link href="./sez_files/owl-carousel.css" rel="stylesheet">
+<link href="./sez_files/ladda.css" rel="stylesheet">
+<link href="./sez_files/pnotify.css" rel="stylesheet">
+<link href="./sez_files/jwindowcrop.css" rel="stylesheet">
+<link href="./sez_files/lightbox.css" rel="stylesheet">
+<link rel="stylesheet" href="./sez_files/jquery-ui.css">
+<script type="text/javascript">
+	var user = {"logged":false};
+	var page = {"namespace":"badges","function":false};
+</script>
+<style type="text/css"></style><style type="text/css">.cf-hidden { display: none; } .cf-invisible { visibility: hidden; }</style></head>
+<body data-namespace="badges" class=" navbar-fixed pace-done"><div class="pace  pace-inactive"><div class="pace-progress" data-progress-text="100%" data-progress="99" style="width: 100%;">
+  <div class="pace-progress-inner"></div>
+</div>
+<div class="pace-activity"></div></div>
+<div id="swf-player" style="width: 0px; height: 0px;"><img id="jp_poster_0" style="width: 0px; height: 0px; display: none;"><audio id="jp_audio_0" preload="metadata" src="http://sc.habbcrazy.net:8080/stream"></audio></div>
+<header id="header" class="canvas">
+<div id="header-waves"></div>
+<div id="header-scene"></div>
+<a class="hidden-lg hidden-md" href="http://www.habbcrazy.net/guides/badges#" id="toggle-sidebar">
+<span class="meta">
+<span class="icon"><i class="ico-paragraph-justify3"></i></span>
+</span>
+</a>
+<div class="container">
+<a href="http://www.habbcrazy.net/" id="logo-container">
+<div id="logo-pt-1"></div>
+<div id="logo-pt-2"></div>
+</a>
+</div>
+ 
+</header>
+<nav id="navbar">
+<div class="viewport" style="position: relative; overflow: hidden;"><div class="container" style="overflow: hidden;">
+<ul class="nav navbar-nav navbar-right">
+<li><a href="http://www.habbcrazy.net/bth/register">Register</a></li>
+<li class="dropdown no-hover">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Login</a>
+<ul class="dropdown-menu dropdown-menu-right dropdown-menu-login" role="menu">
+<li class="ma0 pa10">
+<form method="post" class="no-ajax login-form">
+<div class="form-group">
+<input type="text" name="username" class="form-control" placeholder="Username">
+</div>
+<div class="form-group">
+<input type="password" name="password" class="form-control" placeholder="Password">
+</div>
+<div class="form-group">
+<span class="checkbox custom-checkbox custom-checkbox-primary">
+<input type="checkbox" name="remember" value="1" id="remember-me"> <label for="remember-me">&nbsp;&nbsp;Remember Me</label>
+</span>
+</div>
+<input type="hidden" name="submit" value="true">
+<button type="submit" class="btn btn-block btn-success">Sign In</button>
+</form>
+</li>
+</ul>
+</li>
+</ul>
+<ul class="nav navbar-nav">
+<li><a href="http://www.habbcrazy.net/"><i class="ico-home hidden-sm hidden-xs"></i><span class="hidden-md hidden-lg">Home</span></a></li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">HabbCrazy</a>
+<ul class="dropdown-menu" role="menu">
+<li><a href="http://www.habbcrazy.net/habbcrazy/staff">Staff List</a></li>
+<li><a href="http://www.habbcrazy.net/habbcrazy/jobs">Jobs</a></li>
+<li><a href="http://www.habbcrazy.net/habbcrazy/about">About Us</a></li>
+<li><a href="http://www.habbcrazy.net/community/partners">Link Partners</a></li>
+<li><a href="http://www.habbcrazy.net/habbcrazy/faqs">FAQs</a></li>
+<li><a href="http://www.habbcrazy.net/habbcrazy/disclaimer">Disclaimer</a></li>
+<li><a href="http://www.habbcrazyforum.net/forumdisplay.php?f=110" target="_blank">Contact Us</a></li>
+ 
+</ul>
+</li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Badge Guides</a>
+<ul class="dropdown-menu" role="menu">
+<li><a href="http://www.habbcrazy.net/guides">Available Badges</a></li>
+<li><a href="http://www.habbcrazy.net/news/badges">All Badges</a></li>
+</ul>
+</li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">News</a>
+<ul class="dropdown-menu" role="menu">
+<li><a href="http://www.habbcrazy.net/news/habbcrazy">HabbCrazy</a></li>
+<li><a href="http://www.habbcrazy.net/news/habbo">Habbo News</a></li>
+<li><a href="http://www.habbcrazy.net/news/furni">Furni Finds</a></li>
+<li><a href="http://www.habbcrazy.net/news/badges">Badge Guides</a></li>
+<li><a href="http://www.habbcrazy.net/news/prize">Habbo Prizes</a></li>
+<li><a href="http://www.habbcrazy.net/news/competitions">Competitions</a></li>
+<li><a href="http://www.habbcrazy.net/news/real-life">Real Life</a></li>
+</ul>
+</li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Radio</a>
+<ul class="dropdown-menu" role="menu">
+<li><a href="http://www.habbcrazy.net/radio/timetable">Timetable</a></li>
+<li><a href="http://www.habbcrazy.net/radio/request">Request Line</a></li>
+ 
+<li><a href="http://www.habbcrazy.net/apps/radiodj">Applications</a></li>
+</ul>
+</li>
+<li><a href="http://www.habbcrazy.net/guides/events">Events</a></li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Guides</a>
+<ul class="dropdown-menu" role="menu">
+<li><a href="./sez_files/sez.html">Habbo Badges</a></li>
+<li><a href="http://www.habbcrazy.net/cms/altcodes">Alt Codes</a></li>
+<li><a href="http://www.habbcrazy.net/cms/bc">Builders Club</a></li>
+<li><a href="http://www.habbcrazy.net/cms/duckets">Duckets</a></li>
+<li><a href="http://www.habbcrazy.net/cms/hc">Habbo Club</a></li>
+<li><a href="http://www.habbcrazy.net/cms/exchange">Habbo Exchange</a></li>
+<li><a href="http://www.habbcrazy.net/cms/pets">Pets</a></li>
+<li><a href="http://www.habbcrazy.net/cms/popularevents">Popular Events</a></li>
+<li><a href="http://www.habbcrazy.net/cms/tips">Tips &amp; Tricks</a></li>
+<li><a href="http://www.habbcrazy.net/cms/wired">Wired</a></li>
+<li><a href="http://www.habbcrazy.net/cms/personal-safety">Personal Safety</a></li>
+<li><a href="http://www.habbcrazy.net/cms/safety">Safety Tips</a></li>
+</ul>
+</li>
+<li class="dropdown">
+<a href="http://www.habbcrazy.net/guides/badges#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false">Habbo Tools</a>
+<ul class="dropdown-menu" role="menu">
+<li class="dropdown-header">Habbo Generators</li>
+<li><a href="http://www.habbcrazy.net/goodies/imager">Habbo Imager</a></li>
+<li><a href="http://www.habbcrazy.net/goodies/alts">Alteration Generator</a></li>
+<li><a href="http://www.habbcrazy.net/goodies/animations">Animation Generator</a></li>
+<li><a href="http://www.habbcrazy.net/goodies/kissing">Kissing Generator</a></li>
+<li><a href="http://www.habbcrazy.net/goodies/podium">Podium Generator</a></li>
+ 
+<li><a href="http://www.habbcrazy.net/goodies/banzai">Battle Banzai Generator</a></li>
+<li><a href="http://www.habbcrazy.net/goodies/fonts">Font Generator</a></li>
+<li class="dropdown-header">Habbo Scanners</li>
+<li><a href="http://www.habbcrazy.net/habbo/badges">Badge Scanner</a></li>
+<li><a href="http://www.habbcrazy.net/habbo/top-20">Top 20 Badge Collectors</a></li>
+ 
+</ul>
+</li>
+ 
+<li><a href="http://www.habbcrazyforum.net/" target="_blank">Forum</a></li>
+<li><a href="http://www.habbcrazy.net/pixels">Pixels</a></li>
+</ul>
+</div><div class="scrollbar" style="width: 8px; position: absolute; top: 0px; opacity: 0.4; display: none; border-radius: 7px; z-index: 99; right: 0px; height: 50px; background: rgb(0, 0, 0);"></div><div class="scrollrail" style="width: 8px; height: 100%; position: absolute; top: 0px; display: block; border-radius: 7px; opacity: 0.09; z-index: 90; right: 0px; background: rgb(51, 51, 51);"></div></div> 
+</nav>
+<section class="grey">
+<div class="container pt20 canvas">
+<div class="row">
+<div class="col-md-8 col-lg-9 col-sm-6" id="rotating-banners">
+<div class="panel owl-carousel owl-theme owl-loaded">
+
+
+
+
+
+<div class="owl-stage-outer"><div class="owl-stage" style="transform: translate3d(-3392px, 0px, 0px); transition: 0.25s; width: 7632px;"><div class="owl-item cloned" style="width: 848px; margin-right: 0px;"><div class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/EVENTS_SBANNER.png)">
+</div></div><div class="owl-item cloned" style="width: 848px; margin-right: 0px;"><a href="http://www.habbcrazy.net/radio/timetable" class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/HCC_SBANNER.png)">
+<div class="panel-body col-md-6 fsize16">
+Tune in for HabbCrazy's very own weird and wonderful conspiracies!
+</div>
+</a></div><div class="owl-item" style="width: 848px; margin-right: 0px;"><a href="http://www.habbcrazyforum.net/" class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/HCF_SBANNER.png)" target="_blank">
+<div class="panel-body col-md-6 fsize16">
+Join the discussion at HabbCrazy Forum!
+</div>
+</a></div><div class="owl-item" style="width: 848px; margin-right: 0px;"><div class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/RADIO_SBANNER.png)">
+</div></div><div class="owl-item active" style="width: 848px; margin-right: 0px;"><a href="http://www.habbcrazy.net/habbcrazy/jobs" class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/JOBS_SBANNER.png)">
+</a></div><div class="owl-item" style="width: 848px; margin-right: 0px;"><div class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/EVENTS_SBANNER.png)">
+</div></div><div class="owl-item" style="width: 848px; margin-right: 0px;"><a href="http://www.habbcrazy.net/radio/timetable" class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/HCC_SBANNER.png)">
+<div class="panel-body col-md-6 fsize16">
+Tune in for HabbCrazy's very own weird and wonderful conspiracies!
+</div>
+</a></div><div class="owl-item cloned" style="width: 848px; margin-right: 0px;"><a href="http://www.habbcrazyforum.net/" class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/HCF_SBANNER.png)" target="_blank">
+<div class="panel-body col-md-6 fsize16">
+Join the discussion at HabbCrazy Forum!
+</div>
+</a></div><div class="owl-item cloned" style="width: 848px; margin-right: 0px;"><div class="rotating-banner" style="background-image:url(http://www.habbcrazy.net/images/rotating_banners/RADIO_SBANNER.png)">
+</div></div></div></div><div class="owl-controls"><div class="owl-nav"><div class="owl-prev" style="display: none;">prev</div><div class="owl-next" style="display: none;">next</div></div><div class="owl-dots" style=""><div class="owl-dot"><span></span></div><div class="owl-dot"><span></span></div><div class="owl-dot active"><span></span></div><div class="owl-dot"><span></span></div><div class="owl-dot"><span></span></div></div></div></div>
+</div>
+<div class="col-md-4 col-lg-3 col-sm-6">
+<div class="panel bgcolor-default" id="radio-stats">
+<script class="mustache-template" type="x-tmpl-mustache">
+							{{#status}}
+							<div id="album-art" style="background-image:url({{art}})"></div>
+							<ul class="panel-list">
+								<li id="current-dj"><strong>{{dj}}</strong></li>
+								<li>
+									<div class="col-xs-6 np">
+										<i class="ico-headphones3"></i> {{listeners}}
+									</div>
+									<div class="col-xs-6 np text-right">
+										<i class="ico-heart text-danger"></i> <span id="dj-likes">{{likes}}</span>
+									</div>
+								</li>
+								<li id="current-song"><marquee scrollamount="2">{{raw}}</marquee></li>
+							</ul>
+							{{/status}}
+							{{^status}}
+							<div id="offline">HabbCrazy is currently offline</div>
+							{{/status}}
+						</script>
+<div class="panel-body">
+							<div id="album-art" style="background-image:url(/images/style/no-art.png)"></div>
+							<ul class="panel-list">
+								<li id="current-dj"><strong>DJ ezzza</strong></li>
+								<li>
+									<div class="col-xs-6 np">
+										<i class="ico-headphones3"></i> 6
+									</div>
+									<div class="col-xs-6 np text-right">
+										<i class="ico-heart text-danger"></i> <span id="dj-likes">8</span>
+									</div>
+								</li>
+								<li id="current-song"><marquee scrollamount="2">One Direction - The Girl Is Mine</marquee></li>
+							</ul>
+						</div>
+</div>
+<div class="panel" id="radio-player">
+<div class="panel-body">
+<div id="radio-player-controls">
+<a href="http://www.habbcrazy.net/guides/badges#" data-toggle="refresh" class="border-icon"><i class="ico-refresh"></i></a>
+<a href="http://www.habbcrazy.net/guides/badges#" data-toggle="stop" class="border-icon"><i class="ico-stop22"></i><i style="display:none;" class="ico-play3"></i></a>
+<a href="http://www.habbcrazy.net/guides/badges#" data-toggle="volume" class="border-icon"><i class="ico-volume-up"></i></a>
+<div id="radio-player-controls-toggle">
+<div id="radio-player-controls-extras">
+<a href="http://www.habbcrazy.net/guides/badges#" data-toggle="modal" data-target="#quick-request" class="border-icon"><i class="ico-envelope-alt"></i></a>
+<a href="http://www.habbcrazy.net/guides/badges#" data-toggle="like" class="border-icon text-danger pt1"><i class="ico-heart5"></i></a>
+</div>
+<div id="radio-player-controls-volume">
+<div id="radio-volume" class="ui-slider ui-slider-horizontal ui-widget ui-widget-content ui-corner-all"><span class="ui-slider-handle ui-state-default ui-corner-all" tabindex="0" style="left: 50%;"></span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-xs-12"><div class="alert alert-danger"><button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">×</span></button><h4>Hey, it looks like you're using using AdBlock :(</h4><p>It's cool, we hate ads too. However, advertisements help fund the site and the awesome content that follows, along with funds to provide you with fantastic prizes on Habbo! We would really appreciate it if you would disable AdBlock on HabbCrazy. Thanks!</p></div></div></div></div>
+</section>
+<div class="container mt20 canvas">
+<div class="row">
+<div id="pronto"><div class="col-md-9">
+<div class="panel panel-purple">
+<div class="panel-heading">
+<h3 class="panel-title"><i class="ico-star mr5"></i>Habbo Badges<span></span></h3>
+</div>
+<div class="panel-body pa3">
+<div class="form-group" style="padding: 12px 12px 0 12px;">
+<form class="input-group no-ajax" id="search-badges">
+<input type="text" name="text" class="form-control" placeholder="Search.." value="">
+<span class="input-group-btn">
+<button class="btn btn-primary" type="submit"> <span class="semibold">Search</span></button>
+</span>
+</form>
+</div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Instagram Community Challenge&lt;/strong&gt;&lt;br&gt;For correctly guessing the number of Instagram followers Habbo has."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH19.gif);"></div><div class="code">HGH19</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter Instagram Competition&lt;/strong&gt;&lt;br&gt;One of the 15 winners of the global Ghost Hunters drawing competition!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/SM001.gif);"></div><div class="code">SM001</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;If you go into the spooky forest...&lt;/strong&gt;&lt;br&gt;...you&#39;d better not go alone."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FR270.gif);"></div><div class="code">FR270</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You hit the nail on the head&lt;/strong&gt;&lt;br&gt;For correctly guessing .beeches. in the poll."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK729.gif);"></div><div class="code">UK729</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;The Wraith LTD Rare&lt;/strong&gt;&lt;br&gt;Hween LTD Rare"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH18.gif);"></div><div class="code">HGH18</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History&lt;/strong&gt;&lt;br&gt;Traveling back in Habbo time with MadHabbo!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK735.gif);"></div><div class="code">UK735</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Old School Gamer&lt;/strong&gt;&lt;br&gt;I went on a nostalgic gaming adventure with HabboBites!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/PT106.gif);"></div><div class="code">PT106</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Grey Fountain Rare&lt;/strong&gt;&lt;br&gt;For purchasing Grey Fountain Rare"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/RFG01.gif);"></div><div class="code">RFG01</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Blue Smoke Machine Rare&lt;/strong&gt;&lt;br&gt;For purchasing a Blue Smoke Machine Rare"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/SFR03.gif);"></div><div class="code">SFR03</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History&lt;/strong&gt;&lt;br&gt;Traveling back in Habbo time with MadHabbo!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK734.gif);"></div><div class="code">UK734</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;10k #InstaHabbo Follower Milestone&lt;/strong&gt;&lt;br&gt;Awarded to Habbos for reaching the 10000 #InstaHabbo follower milestone"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/DE133.gif);"></div><div class="code">DE133</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Horror Story with HabboQuests&lt;/strong&gt;&lt;br&gt;I believe in ghosts, do you?"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ES661.gif);"></div><div class="code">ES661</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Horror Story with HFFM&lt;/strong&gt;&lt;br&gt;I&#39;ll get you my pretty...!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ES689.gif);"></div><div class="code">ES689</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Horror Story with  ThisHabbo&lt;/strong&gt;&lt;br&gt;Trick or treat...muahaha!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ES700.gif);"></div><div class="code">ES700</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween ZombieRun with HabbCrazy&lt;/strong&gt;&lt;br&gt;Are you zombie bait?"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FR721.gif);"></div><div class="code">FR721</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween ZombieRun with HabboTiles&lt;/strong&gt;&lt;br&gt;We want your brains!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/BR405.gif);"></div><div class="code">BR405</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Zombierun with Habbox&lt;/strong&gt;&lt;br&gt;It&#39;s all fun and games, until I eat your brains!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/DE503.gif);"></div><div class="code">DE503</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with HabboHoliday&lt;/strong&gt;&lt;br&gt;If the broom fits ride it!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FI042.gif);"></div><div class="code">FI042</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with Puhekupla&lt;/strong&gt;&lt;br&gt;Rising from the dead!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FI044.gif);"></div><div class="code">FI044</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with HabboBites&lt;/strong&gt;&lt;br&gt;Have a Spooktacular Habboween!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FI045.gif);"></div><div class="code">FI045</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;The Culprit is Confirmed&lt;/strong&gt;&lt;br&gt;MOD-Cle0 regaled you with her spooky tale."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/FI127.gif);"></div><div class="code">FI127</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Spooked?&lt;/strong&gt;&lt;br&gt;Habboween is just around the corner"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK732.gif);"></div><div class="code">UK732</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Be your authentic self&lt;/strong&gt;&lt;br&gt;Don&#39;t hide yourself in regret, just love yourself and you&#39;re set."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK733.gif);"></div><div class="code">UK733</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Cozzie Change with Flyhabbo&lt;/strong&gt;&lt;br&gt;Look... I got some good barbecue here!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/IT958.gif);"></div><div class="code">IT958</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Cozzie Change with MadHabbo&lt;/strong&gt;&lt;br&gt;Help! Help, Mommy!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/IT959.gif);"></div><div class="code">IT959</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Cozzie Change with HabboHappy&lt;/strong&gt;&lt;br&gt;I&#39;m having an old friend for dinner."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/IT960.gif);"></div><div class="code">IT960</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with HabboHoliday&lt;/strong&gt;&lt;br&gt;The only thing we have to fear is fear itself... and evil clowns."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/NT164.gif);"></div><div class="code">NT164</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with Puhekupla&lt;/strong&gt;&lt;br&gt;Brains, brains, brains...!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/NT165.gif);"></div><div class="code">NT165</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habboween Telephrase with HabboBites&lt;/strong&gt;&lt;br&gt;Only if I had a ... crystal ball!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/NT166.gif);"></div><div class="code">NT166</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Alien Abduction&lt;/strong&gt;&lt;br&gt;Become one alongside the aliens with Habbox"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK730.gif);"></div><div class="code">UK730</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Puhekupla&#39;s Scary Weekend Event&lt;/strong&gt;&lt;br&gt;It&#39;s Habbo, nothing bad happens here!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK731.gif);"></div><div class="code">UK731</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Evil Frank&#39;s Office Bundle&lt;/strong&gt;&lt;br&gt;For purchasing the Evil Frank&#39;s Office Bundle"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH04.gif);"></div><div class="code">HGH04</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;What do you call an aligator in a vest?&lt;/strong&gt;&lt;br&gt;An inVESTagator!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK728.gif);"></div><div class="code">UK728</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;HabboTile&#39;s Spring &amp; Autumn Watch&lt;/strong&gt;&lt;br&gt;Don&#39;t Fall into Spring!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK725.gif);"></div><div class="code">UK725</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Creepy Dressing Room Bundle&lt;/strong&gt;&lt;br&gt;For purchasing the Creepy Dressing Room Bundle"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH02.gif);"></div><div class="code">HGH02</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Breast Cancer Awareness month&lt;/strong&gt;&lt;br&gt;Thanks for attending Breast Cancer Awareness Session with the Ambassadors"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK727.gif);"></div><div class="code">UK727</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You&#39;re in great danger!&lt;/strong&gt;&lt;br&gt;You have been warned..."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/IT649.gif);"></div><div class="code">IT649</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;A tale old as time...&lt;/strong&gt;&lt;br&gt;BaW Story Time Competition Winner 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/PT111.gif);"></div><div class="code">PT111</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;BaW Season 13 Poll&lt;/strong&gt;&lt;br&gt;Thanks for being part of this!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK712.gif);"></div><div class="code">UK712</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;LovelsLove with HabboHoliday.net&lt;/strong&gt;&lt;br&gt;Love always wins"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK726.gif);"></div><div class="code">UK726</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Secret Badge 4/5&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH13.gif);"></div><div class="code">HGH13</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Secret Badge 5/5&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH14.gif);"></div><div class="code">HGH14</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You Escaped from wolfguy!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016" aria-describedby="tooltip143110"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH07.gif);"></div><div class="code">HGH07</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You Escaped from the Dollie Spirit!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH06.gif);"></div><div class="code">HGH06</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You Escaped from the Burning man!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH08.gif);"></div><div class="code">HGH08</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Month- Fast Food&lt;/strong&gt;&lt;br&gt;You ate some nostalgia in Satu&#39;s Fast Food game."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ITA80.gif);"></div><div class="code">ITA80</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Month- Safety Events&lt;/strong&gt;&lt;br&gt;I won&#39;t fall prey to the Kingphisher"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK724.gif);"></div><div class="code">UK724</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You escaped from the zombies!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH05.gif);"></div><div class="code">HGH05</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Month- Snowstorm&lt;/strong&gt;&lt;br&gt;I slayed in Alexthedoc&#39;s SnowStorm game!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK723.gif);"></div><div class="code">UK723</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You Escaped from the Hungry Spirits!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH09.gif);"></div><div class="code">HGH09</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;You survived thanks to your Halloween Knowlegde!&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH10.gif);"></div><div class="code">HGH10</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Secret Badge 1/5&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH11.gif);"></div><div class="code">HGH11</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Secret Badge 2/5&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH12.gif);"></div><div class="code">HGH12</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Secret Badge 3/5&lt;/strong&gt;&lt;br&gt;Haunted Habbo Hotel 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/HGH15.gif);"></div><div class="code">HGH15</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;HFFM Game of Habbos&lt;/strong&gt;&lt;br&gt;When you play the Game of Habbos, you win or lose."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/IT948.gif);"></div><div class="code">IT948</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;The Lido&lt;/strong&gt;&lt;br&gt;One last dip before the summer is over"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ITB61.gif);"></div><div class="code">ITB61</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Dedicated to our one and only &quot;Mod-rocker&quot;&lt;/strong&gt;&lt;br&gt;Let&#39;s Rock &#39;n´ Roll with Mod-Aukiro."><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/UK722.gif);"></div><div class="code">UK722</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Buff&lt;/strong&gt;&lt;br&gt;You answered all the questions in Dracco.&#39;s Habbo History quizz correctly!"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ITB60.gif);"></div><div class="code">ITB60</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Month- Melting Carpets&lt;/strong&gt;&lt;br&gt;Won a round of Melting Carpets, September 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/NL223.gif);"></div><div class="code">NL223</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Month- Melting Carpets&lt;/strong&gt;&lt;br&gt;Won a round of Melting Carpets, September 2016"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/NL233.gif);"></div><div class="code">NL233</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Game&lt;/strong&gt;&lt;br&gt;Created by Pira.pora"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/DE879.gif);"></div><div class="code">DE879</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Habbo History Game&lt;/strong&gt;&lt;br&gt;Game created by Pira.pora"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/TR147.gif);"></div><div class="code">TR147</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter X&lt;/strong&gt;&lt;br&gt;For purifying 140 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter10.gif);"></div><div class="code">ACH_GhostHunter10</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter I&lt;/strong&gt;&lt;br&gt;For purifying 1 habboween furniture"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter1.gif);"></div><div class="code">ACH_GhostHunter1</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter II&lt;/strong&gt;&lt;br&gt;For purifying 5 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter2.gif);"></div><div class="code">ACH_GhostHunter2</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter III&lt;/strong&gt;&lt;br&gt;For purifying 10 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter3.gif);"></div><div class="code">ACH_GhostHunter3</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter IV&lt;/strong&gt;&lt;br&gt;For purifying 20 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter4.gif);"></div><div class="code">ACH_GhostHunter4</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter V&lt;/strong&gt;&lt;br&gt;For purifying 40 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter5.gif);"></div><div class="code">ACH_GhostHunter5</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter VI&lt;/strong&gt;&lt;br&gt;For purifying 60 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter6.gif);"></div><div class="code">ACH_GhostHunter6</div></div>
+<div data-toggle="tooltip" data-html="true" title="" class="badge-icon badge-icon-full" data-original-title="&lt;strong&gt;Ghost Hunter VII&lt;/strong&gt;&lt;br&gt;For purifying 80 habboween furnitures"><div class="image" style="background-image:url(http://habboo-a.akamaihd.net/c_images/album1584/ACH_GhostHunter7.gif);"></div><div class="code">ACH_GhostHunter7</div></div>
+</div>
+</div>
+<div class="panel">
+<div class="panel-body pa10 pb5 text-center">
+<ul class="pagination mt0 mb0"><li class="active"><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=1">1</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=2">2</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=3">3</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=4">4</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=5">5</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=6">6</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=7">7</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=8">8</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=9">9</a></li><li class="disabled"><a data-scroll="false" href="javascript:void(0);" target="_blank">...</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=63">63</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=64">64</a></li><li><a data-scroll="false" href="http://www.habbcrazy.net/guides/guides/badges?p=2">Next</a></li></ul>
+</div>
+</div>
+</div></div>
+<div class="col-md-3" id="right-panels">
+<div class="panel panel-success" style="display:none;">
+<div class="panel-heading">
+<h3 class="panel-title"><i class="ico-newspaper mr5"></i>What's Going On?</h3>
+</div>
+<div class="panel-body">
+</div>
+</div>
+<div class="panel panel-success" id="online-users">
+<div class="panel-heading">
+<h3 class="panel-title"><i class="ico-users mr5"></i><span id="users-count">0</span> Online Users<span class="pull-right hidden-md"><span id="guests-count">55</span> guests</span></h3>
+</div>
+<script class="mustache-template" type="x-tmpl-mustache">
+					{{#data}}<a href="/bth/profile/{{username}}" style="background-image:url({{avatar}});" title="{{username}}" class="online-avatar tool-tip"></a>{{/data}}
+					</script>
+<div class="panel-body pa5">
+</div>
+</div>
+<div class="panel panel-inverse" id="todays-events">
+<div class="panel-heading">
+<h3 class="panel-title"><i class="ico-pacman mr5"></i> Today's Events <span>(3)</span></h3>
+</div>
+<div class="panel-body np" style="min-height:231px;min-height:0px;" data-visible="true">
+<script class="mustache-template" type="x-tmpl-mustache">
+						{{#data}}<li{{#room}} class="active"{{/room}}><strong class="text-success">{{name}} {{time}}</strong><br>Hosted by {{host}}{{#room}}<a target="_blank" href="https://www.habbo.com/room/{{room}}" class="go-to" title="Enter Event"></a>{{/room}}</li>{{/data}}
+						</script>
+<ul class="panel-list">
+						<li><strong class="text-success">Bank Game 09:00 AM</strong><br>Hosted by grebbygirl</li><li><strong class="text-success">Bank Game 10:00 AM</strong><br>Hosted by grebbygirl</li><li><strong class="text-success">Bank Game 01:00 PM</strong><br>Hosted by d4ddy</li>
+						</ul>
+<div class="alert bgstripped alert-danger ma5" style="display:none;">
+There are currently no upcoming events for today.
+</div>
+</div>
+</div>
+</div>
+<div class="col-sm-12 text-center">
+<script async="" src="./sez_files/adsbygoogle.js"></script>
+ 
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5006970745311393" data-ad-slot="3021387825" data-ad-format="auto"></ins>
+<script>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+				</script>
+</div>
+</div>
+</div>
+<div class="modal fade" id="quick-request" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+<div class="modal-dialog">
+<form class="modal-content no-ajax" novalidate="">
+<div class="modal-header">
+<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+<h4 class="modal-title" id="myModalLabel">Request Line</h4>
+</div>
+<div class="modal-body">
+<div class="alert hidden"></div>
+<div class="row mb10">
+<div class="col-md-12">
+<img src="./sez_files/quick-request.png" width="199" height="52" class="pull-right ma5">Welcome to the requests and shoutouts page. Please fill in this form when you want to request a song to be played on the Radio, have your shoutout read, or you just want to contact the online DJ.
+</div>
+</div>
+<div class="form-group">
+<div class="row">
+<div class="col-md-12">
+<label>Habbo Name <strong class="text-danger">*</strong></label>
+<input type="text" name="habbo" class="form-control" placeholder=".:Jack120:." required="" data-parsley-id="6942"><ul class="parsley-errors-list" id="parsley-id-6942"></ul>
+</div>
+</div>
+</div>
+<div class="form-group">
+<div class="row">
+<div class="col-md-12">
+<label>Type <strong class="text-danger">*</strong></label>
+<select name="type" class="form-control" data-parsley-id="4409">
+<option value="1">Request</option>
+<option value="2">Shoutout</option>
+<option value="3">Joke</option>
+<option value="4">Competition</option>
+<option value="5">Other</option>
+</select><ul class="parsley-errors-list" id="parsley-id-4409"></ul>
+</div>
+</div>
+</div>
+<div class="form-group">
+<div class="row">
+<div class="col-md-12">
+<label>Message <strong class="text-danger">*</strong></label>
+<textarea name="message" rows="3" class="form-control" required="" data-parsley-id="8746"></textarea><ul class="parsley-errors-list" id="parsley-id-8746"></ul>
+</div>
+</div>
+</div>
+</div>
+<div class="modal-footer">
+<button type="submit" class="btn btn-primary btn-block">Send Request</button>
+</div>
+</form>
+</div>
+</div>
+<footer id="footer">
+<div class="container">
+<div class="row">
+<div class="col-xs-12">
+<div class="copyright pull-left">© HabbCrazy 2005 - 2016</div>
+<ul class="footer-links pull-right">
+<li><a href="http://www.facebook.com/habbcrazy" target="_blank"><i class="ico ico-facebook mr2"></i>Facebook</a></li>
+<li><a href="http://www.twitter.com/habbcrazy" target="_blank"><i class="ico ico-twitter mr5"></i>Twitter</a></li>
+<li><a href="http://www.habbcrazyforum.net/" target="_blank"><i class="ico-list4 mr4"></i>Forum</a></li>
+</ul>
+</div>
+<div class="col-xs-12 mt20">
+HabbCrazy is not affiliated with, endorsed, sponsored, or specifically approved by Sulake Corporation Oy or its Affiliates.<br>HabbCrazy may use the trademarks and other intellectual property of Habbo, which is permitted under Habbo Fan Site Policy.
+</div>
+</div>
+</div>
+</footer>
+<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+	  ga('create', 'UA-2692829-3', 'auto');
+	  ga('send', 'pageview');
+	</script>
+<script src="./sez_files/vendor.js"></script>
+<script src="./sez_files/pusher.min.js" type="text/javascript"></script>
+<script src="./sez_files/habbcrazy.js"></script>
+
+<div class="tooltip fade top in" role="tooltip" id="tooltip143110" style="top: 945px; left: 49.5px; display: block;"><div class="tooltip-arrow" style="left: 50%;"></div><div class="tooltip-inner"><strong>You Escaped from wolfguy!</strong><br>Haunted Habbo Hotel 2016</div></div></body></html>
